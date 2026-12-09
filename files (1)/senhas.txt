@@ -1,0 +1,10 @@
+msfadmin
+admin
+123456
+password
+toor
+root
+batman
+qwerty
+letmein
+senha123
