@@ -218,12 +218,5 @@ Este laboratório reforçou, na prática, como **credenciais padrão e política
 
 ---
 
-## 📎 Referências
-
-- [Kali Linux – Site Oficial](https://www.kali.org/)
-- [DVWA – Damn Vulnerable Web Application](https://github.com/digininja/DVWA)
-- [Medusa – Documentação](http://foofus.net/goons/jmk/medusa/medusa.html)
-- [Nmap – Manual Oficial](https://nmap.org/book/man.html)
-- [Metasploitable 2 – Rapid7](https://docs.rapid7.com/metasploit/metasploitable-2/)
 
 ---
