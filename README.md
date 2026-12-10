@@ -227,6 +227,3 @@ Este laboratório reforçou, na prática, como **credenciais padrão e política
 - [Metasploitable 2 – Rapid7](https://docs.rapid7.com/metasploit/metasploitable-2/)
 
 ---
-
-**Autor:** _[seu nome aqui]_
-**Curso:** Formação em Segurança Ofensiva — DIO
